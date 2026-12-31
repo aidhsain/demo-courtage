@@ -8,7 +8,7 @@
 :root {
   --ink: #0f223d; --soft: #56657a; --line: #dfe5ee; --page: #ffffff; --card: #ffffff;
   --blue: #183358; --blue-dark: #0f223d; --blue-pale: #e9eff7; --saffron: #b4823e; --saffron-pale: #f7f0e6; --saffron-ink: #6b4a1e; --teal: #0d9488;
-  --green: #0d7650; --green-pale: #dff4eb; --red: #b3261e; --red-pale: #fbe6e4;
+  --green: #0d7650; --green-pale: #dff4eb; --wa: #25d366; --wa-dark: #075e54; --wa-pale: #d9fdd3; --red: #b3261e; --red-pale: #fbe6e4;
   --radius: 10px; --title: Bricolage, system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
@@ -68,6 +68,7 @@ footer { padding: 18px clamp(16px, 5vw, 64px); color: var(--soft); font-size: 13
 .booking { display: grid; gap: 12px; margin-top: 8px; padding-top: 18px; border-top: 1px solid var(--line); }
 .days, .times { display: flex; flex-wrap: wrap; gap: 8px; } .days [aria-pressed=true] { background: var(--blue); border-color: var(--blue); color: #fff; }
 .times .btn { min-width: 76px; font-variant-numeric: tabular-nums; }
+#whatsapp { border: 2px solid var(--wa); } #whatsapp:hover { color: var(--wa-dark); }
 </style><meta name="robots" content="noindex, nofollow"></head>
 <body>
   <header class="top"><strong id="brand"></strong><a class="btn" id="whatsapp" hidden rel="noopener">Écrire sur WhatsApp</a></header>

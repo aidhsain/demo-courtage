@@ -7,7 +7,7 @@
 :root {
   --ink: #0f223d; --soft: #56657a; --line: #dfe5ee; --page: #ffffff; --card: #ffffff;
   --blue: #183358; --blue-dark: #0f223d; --blue-pale: #e9eff7; --saffron: #b4823e; --saffron-pale: #f7f0e6; --saffron-ink: #6b4a1e; --teal: #0d9488;
-  --green: #0d7650; --green-pale: #dff4eb; --red: #b3261e; --red-pale: #fbe6e4;
+  --green: #0d7650; --green-pale: #dff4eb; --wa: #25d366; --wa-dark: #075e54; --wa-pale: #d9fdd3; --red: #b3261e; --red-pale: #fbe6e4;
   --radius: 10px; --title: Bricolage, system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
@@ -81,6 +81,8 @@ pre.codes { margin: 0; padding: 14px; background: var(--page); border-radius: 10
 .cols3 { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; } .cols3 .bars > div { grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; } .cols3 .bars > div > :nth-child(2) { grid-area: 2 / 1 / 3 / 3; } .cols3 .bars i { height: 10px; }
 .cases { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 10px; } .cases button { display: grid; gap: 6px; align-content: space-between; justify-items: start; padding: 12px 14px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); text-align: start; } .cases button:hover { border-color: var(--blue); background: var(--blue-pale); } .cases small { color: var(--soft); font-size: 12.5px; } .cases button > span:nth-child(2) { width: 100%; font-weight: 550; }
 @media (max-width: 980px) { .kpi { grid-template-columns: repeat(2, minmax(0, 1fr)); } .cols3 { grid-template-columns: minmax(0, 1fr); } }
+/* Le vert WhatsApp marque ce qui touche au canal : l'entrée du menu et la conversation. */
+.side nav a[href='#/conversations'] { box-shadow: inset 0 0 0 2px var(--wa); } .card.chat { border: 2px solid var(--wa); }
 </style><meta name="robots" content="noindex, nofollow"></head>
 <body><div id="root"></div><script>// Dans les deux écrans : chaque appel /api part vers la page principale, qui joue le serveur.
 {
