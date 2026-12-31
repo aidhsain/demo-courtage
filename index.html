@@ -9,7 +9,7 @@
 :root {
   --ink: #0f223d; --soft: #56657a; --line: #dfe5ee; --page: #ffffff; --card: #ffffff;
   --blue: #183358; --blue-dark: #0f223d; --blue-pale: #e9eff7; --saffron: #b4823e; --saffron-pale: #f7f0e6; --saffron-ink: #6b4a1e; --teal: #0d9488;
-  --green: #0d7650; --green-pale: #dff4eb; --red: #b3261e; --red-pale: #fbe6e4;
+  --green: #0d7650; --green-pale: #dff4eb; --wa: #25d366; --wa-dark: #075e54; --wa-pale: #d9fdd3; --red: #b3261e; --red-pale: #fbe6e4;
   --radius: 10px; --title: Bricolage, system-ui, sans-serif;
 }
 * { box-sizing: border-box; }
@@ -50,10 +50,11 @@ html, body { height: 100%; }
 body { display: grid; grid-template-rows: auto minmax(0, 1fr); height: 100dvh; background: var(--page); }
 .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; padding: 10px clamp(12px, 3vw, 28px); background: var(--blue); color: #fff; }
 .bar strong { font: 700 18px var(--title); }
-.bar span { font-size: 14px; color: #cfdbea; }
+.bar span { font-size: 14px; color: #d5efe6; }
 .tabs { display: flex; gap: 6px; margin-left: auto; }
 .tabs button { min-height: 44px; padding: 8px 16px; border: 0; border-radius: 10px; background: transparent; color: #fff; font-weight: 600; }
 .tabs button:not([aria-pressed=true]):hover { background: rgb(255 255 255 / .14); } .tabs [aria-pressed=true] { background: #fff; color: var(--blue-dark); }
+.tabs [data-tab=robot] { box-shadow: inset 0 0 0 2px var(--wa); }
 .v { min-height: 0; } iframe { display: block; width: 100%; height: 100%; border: 0; background: var(--page); }
 #v-robot { overflow: auto; }
 .duo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 420px); gap: clamp(24px, 5vw, 72px); max-width: 1120px; margin: 0 auto; padding: clamp(16px, 3vw, 36px); min-height: 100%; align-items: start; }
@@ -61,10 +62,10 @@ body { display: grid; grid-template-rows: auto minmax(0, 1fr); height: 100dvh; b
 .duo h2 { margin: 26px 0 8px; } .langs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 8px; } .langs .btn { min-height: 44px; } .ex { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; margin-top: 12px; }
 .ex button { display: grid; gap: 5px; align-content: space-between; justify-items: start; padding: 10px 14px; border: 1px solid var(--line); border-radius: 10px; background: #fff; text-align: start; } .ex button:hover { border-color: var(--blue); background: var(--blue-pale); } .ex small { color: var(--soft); font-size: 12.5px; } .ex button > span:nth-child(2) { width: 100%; font-weight: 550; }
 .state { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
-.phone { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; height: min(660px, calc(100dvh - 130px)); min-height: 420px; border-radius: 22px; overflow: hidden; background: #f3f6fa; border: 1px solid var(--line); box-shadow: 0 12px 40px rgb(15 34 61 / .12); position: sticky; top: 24px; }
-.phone header { padding: 14px 18px; background: var(--ink); color: #fff; } .phone header b { display: block; font-size: 16px; } .phone header span { font-size: 13px; color: #cfdbea; }
+.phone { --line: #cfe9d8; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; height: min(660px, calc(100dvh - 130px)); min-height: 420px; border-radius: 22px; overflow: hidden; background: #f3f6fa; border: 3px solid var(--wa); box-shadow: 0 12px 40px rgb(15 34 61 / .12); position: sticky; top: 24px; }
+.phone header { padding: 14px 18px; background: var(--wa-dark); color: #fff; } .phone header b { display: block; font-size: 16px; } .phone header span { font-size: 13px; color: #cfdbea; }
 #msgs { overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 8px; }
-.m { align-self: flex-start; max-width: 86%; padding: 9px 13px; border-radius: 14px 14px 14px 4px; background: #fff; white-space: pre-wrap; overflow-wrap: anywhere; } .m.me { align-self: flex-end; background: #d5e3f5; border-radius: 14px 14px 4px 14px; }
+.m { align-self: flex-start; max-width: 86%; padding: 9px 13px; border-radius: 14px 14px 14px 4px; background: #fff; white-space: pre-wrap; overflow-wrap: anywhere; } .m.me { align-self: flex-end; background: var(--wa-pale); border-radius: 14px 14px 4px 14px; }
 .m small { display: block; font-weight: 600; color: var(--blue); } .m.wait { color: var(--soft); }
 .quick { display: grid; gap: 6px; margin-top: 10px; } .quick button { min-height: 44px; border: 1px solid #b7c2d3; border-radius: 10px; background: #fff; color: var(--blue); font-weight: 600; }
 .empty { margin: auto; color: var(--soft); text-align: center; }
